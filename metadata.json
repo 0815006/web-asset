@@ -1,0 +1,5 @@
+{
+  "name": "银行测试资产库",
+  "description": "企业级银行知识库与资产管理系统，集成Solr搜索、产品画像及严格的文档管理功能。",
+  "requestFramePermissions": []
+}
